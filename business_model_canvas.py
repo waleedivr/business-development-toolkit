@@ -154,8 +154,8 @@ def render_png(data: dict, path: Path) -> None:
         "cost_structure": "#eef1f5",
         "revenue_streams": "#e7f6f1",
     }
-    wide = {"cost_structure", "revenue_streams", "value_propositions",
-            "key_partners", "customer_segments"}
+    # Only the blocks that span more than one column get a wide text measure.
+    wide = {"cost_structure", "revenue_streams"}
 
     fig.text(0.015, 0.955, name, fontsize=19, fontweight="bold", color="#111827")
     if data.get("description"):
@@ -172,19 +172,22 @@ def render_png(data: dict, path: Path) -> None:
         ax.text(0.035, 0.965, label.upper(), transform=ax.transAxes,
                 va="top", ha="left", fontsize=9.5, fontweight="bold", color="#111827")
 
-        width = 62 if key in wide else 34
+        width = 74 if key in wide else 26
         body_lines = []
         for text in blocks[key]:
             body_lines.extend(textwrap.wrap(text, width=width) or [""])
-        if not body_lines:
+            body_lines.append("")
+        if body_lines:
+            body_lines.pop()          # no blank line after the last entry
+        else:
             body_lines = ["(empty)"]
         # Cap the lines so a very full block cannot spill outside its box.
-        max_lines = 9 if key in wide else 12
+        max_lines = 6 if key in wide else 18
         if len(body_lines) > max_lines:
             body_lines = body_lines[:max_lines - 1] + ["..."]
-        ax.text(0.035, 0.885, "\n".join(body_lines), transform=ax.transAxes,
-                va="top", ha="left", fontsize=8.2, color="#1f2937",
-                linespacing=1.45)
+        ax.text(0.04, 0.885, "\n".join(body_lines), transform=ax.transAxes,
+                va="top", ha="left", fontsize=7.4 if key not in wide else 7.8,
+                color="#1f2937", linespacing=1.5, clip_on=True)
 
     path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(path, facecolor=fig.get_facecolor())
