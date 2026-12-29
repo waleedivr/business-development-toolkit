@@ -1,0 +1,10 @@
+{
+  "market": {"name": "Field-service software, Egypt", "currency": "EGP"},
+  "tam": {"total_customers": 420000, "annual_spend_per_customer": 9000},
+  "sam_filters": [
+    {"name": "Companies with 10+ staff", "share": 0.22},
+    {"name": "Already paying for business software", "share": 0.35},
+    {"name": "Within Cairo, Giza and Alexandria", "share": 0.58}
+  ],
+  "som": {"obtainable_share": 0.04, "years": 3, "annual_growth": 0.15}
+}

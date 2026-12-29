@@ -1,0 +1,4 @@
+# Everything in this toolkit runs on the Python 3.8+ standard library.
+# matplotlib is only needed if you want the Business Model Canvas rendered as
+# a PNG image (--png). Markdown and terminal output work without it.
+matplotlib>=3.5

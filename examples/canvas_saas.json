@@ -1,0 +1,71 @@
+{
+  "name": "Nile Ops",
+  "description": "Field-service management SaaS for Egyptian SMEs (10-200 staff)",
+  "date": "2026-12-30",
+  "customer_segments": [
+    "Facilities and maintenance companies with 10-100 technicians",
+    "Distributors running daily delivery routes",
+    "Owners and operations managers who still run dispatch on WhatsApp"
+  ],
+  "value_propositions": [
+    "Dispatch, tracking and invoicing in one place instead of five WhatsApp groups",
+    "Arabic-first interface that technicians can use on a low-end Android phone",
+    "Setup in a week, with the client's existing customer list imported"
+  ],
+  "channels": [
+    "Direct sales through the founder's consulting network",
+    "Partner resellers who already serve SMEs",
+    "Search and LinkedIn content on operations management"
+  ],
+  "customer_relationships": [
+    "Onboarding call plus two weeks of hands-on support",
+    "Dedicated WhatsApp support line during business hours",
+    "Quarterly review call with the owner"
+  ],
+  "revenue_streams": [
+    {
+      "name": "Monthly subscription",
+      "model": "per technician seat",
+      "price": 350,
+      "volume": 340
+    },
+    {
+      "name": "One-time implementation",
+      "model": "fixed fee",
+      "price": 15000,
+      "volume": 2
+    }
+  ],
+  "key_resources": [
+    "Product and engineering team (3 people)",
+    "Implementation playbook and imported-data templates",
+    "Support team with Arabic-language coverage"
+  ],
+  "key_activities": [
+    "Product development and hosting operations",
+    "Customer onboarding and data migration",
+    "Sales pipeline and partner enablement"
+  ],
+  "key_partners": [
+    "Cloud hosting provider",
+    "Accounting-software vendors for invoice integration",
+    "Resellers with existing SME books"
+  ],
+  "cost_structure": [
+    {
+      "name": "Salaries and contractors",
+      "type": "fixed",
+      "amount": 85000
+    },
+    {
+      "name": "Hosting and infrastructure",
+      "type": "variable",
+      "amount": 8000
+    },
+    {
+      "name": "Sales and marketing",
+      "type": "variable",
+      "amount": 12000
+    }
+  ]
+}

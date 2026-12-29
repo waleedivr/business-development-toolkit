@@ -1,0 +1,8 @@
+{
+  "unit_cost": 120,
+  "fixed_costs_monthly": 40000,
+  "target_margin_pct": 65,
+  "market_price": 450,
+  "expected_volume": 220,
+  "markup_pct": 150
+}
